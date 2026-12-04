@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Minimalist Computer Science student study desk illustration">
+  <defs>
+    <linearGradient id="bgDesk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF4EC"/>
+      <stop offset="55%" stop-color="#F2E4D5"/>
+      <stop offset="100%" stop-color="#E7D4C0"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="deskTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8D7C5"/>
+      <stop offset="100%" stop-color="#D7BEAA"/>
+    </linearGradient>
+    <linearGradient id="laptopBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EE"/>
+      <stop offset="100%" stop-color="#DDD0C3"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F4EAE0"/>
+      <stop offset="100%" stop-color="#E7D8EC"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#785239" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Soft Warm Wall Background -->
+  <rect width="800" height="600" fill="url(#bgDesk)"/>
+
+  <!-- Ambient Pastel Orbs -->
+  <circle cx="150" cy="120" r="140" fill="#F4D3BE" opacity="0.45"/>
+  <circle cx="670" cy="140" r="150" fill="#D5E2D7" opacity="0.45"/>
+  <circle cx="480" cy="360" r="120" fill="#E2DAEC" opacity="0.38"/>
+
+  <!-- Diagonal Sunlight Shafts -->
+  <polygon points="0,0 290,0 480,600 140,600" fill="url(#sunbeam)"/>
+  <polygon points="330,0 440,0 640,600 500,600" fill="url(#sunbeam)" opacity="0.5"/>
+
+  <!-- Desk Surface -->
+  <rect x="0" y="425" width="800" height="175" fill="url(#deskTop)"/>
+  <line x1="0" y1="425" x2="800" y2="425" stroke="#FFF9F2" stroke-width="2" opacity="0.7"/>
+
+  <!-- Ceramic Vase with Botanical Stems (Left) -->
+  <g filter="url(#softShadow)">
+    <path d="M126 320 C118 260 135 215 160 170" fill="none" stroke="#8F735E" stroke-width="3" stroke-linecap="round"/>
+    <path d="M138 320 C150 265 178 228 205 198" fill="none" stroke="#9D836E" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="148" cy="212" rx="18" ry="8" transform="rotate(-38 148 212)" fill="#C6D5C8"/>
+    <ellipse cx="123" cy="242" rx="16" ry="7" transform="rotate(28 123 242)" fill="#D7E2D8"/>
+    <ellipse cx="177" cy="236" rx="18" ry="8" transform="rotate(-24 177 236)" fill="#EED0CC"/>
+    <circle cx="161" cy="170" r="12" fill="#F6E5D8"/>
+    <circle cx="206" cy="198" r="10" fill="#F2D7CE"/>
+    <!-- Vase -->
+    <path d="M108 320 L152 320 L164 415 C165 428 153 438 130 438 C107 438 95 428 96 415 Z" fill="#FBF6F0" stroke="#E2D1C0" stroke-width="2"/>
+    <ellipse cx="130" cy="320" rx="22" ry="6" fill="#E9DACB"/>
+  </g>
+
+  <!-- Sleek Laptop (Center) -->
+  <g filter="url(#softShadow)">
+    <!-- Screen Lid -->
+    <rect x="235" y="182" width="330" height="225" rx="18" fill="url(#laptopBody)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <rect x="249" y="196" width="302" height="197" rx="10" fill="url(#screenGlow)"/>
+    <!-- Browser / Code UI inside screen -->
+    <circle cx="268" cy="214" r="4.5" fill="#E8B9B2"/>
+    <circle cx="283" cy="214" r="4.5" fill="#E8D2A9"/>
+    <circle cx="298" cy="214" r="4.5" fill="#B9D0BC"/>
+    <rect x="266" y="232" width="115" height="62" rx="10" fill="#FFFFFF" opacity="0.82"/>
+    <rect x="278" y="246" width="65" height="8" rx="4" fill="#9B7053" opacity="0.55"/>
+    <rect x="278" y="262" width="88" height="6" rx="3" fill="#C4B09F" opacity="0.65"/>
+    <rect x="278" y="274" width="72" height="6" rx="3" fill="#C4B09F" opacity="0.5"/>
+
+    <rect x="394" y="232" width="140" height="140" rx="12" fill="#FFFFFF" opacity="0.72"/>
+    <rect x="410" y="250" width="96" height="8" rx="4" fill="#9B7053" opacity="0.45"/>
+    <rect x="410" y="268" width="108" height="6" rx="3" fill="#B69F8D" opacity="0.5"/>
+    <rect x="410" y="282" width="84" height="6" rx="3" fill="#B69F8D" opacity="0.45"/>
+    <rect x="410" y="304" width="108" height="50" rx="8" fill="#F2E2D4" opacity="0.8"/>
+
+    <rect x="266" y="306" width="115" height="66" rx="10" fill="#FFFFFF" opacity="0.75"/>
+    <circle cx="292" cy="339" r="15" fill="#EED0CC"/>
+    <rect x="316" y="328" width="52" height="7" rx="3.5" fill="#9B7053" opacity="0.55"/>
+    <rect x="316" y="342" width="40" height="6" rx="3" fill="#C4B09F" opacity="0.6"/>
+
+    <!-- Laptop Base -->
+    <path d="M202 414 L598 414 C606 414 612 420 610 427 L606 436 C604 441 598 444 590 444 L210 444 C202 444 196 441 194 436 L190 427 C188 420 194 414 202 414 Z" fill="url(#laptopBody)" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="366" y="421" width="68" height="6" rx="3" fill="#C9B7A7"/>
+  </g>
+
+  <!-- Open Notebook & Pen (Right) -->
+  <g filter="url(#softShadow)">
+    <rect x="615" y="454" width="130" height="84" rx="10" fill="#FFFDF9" stroke="#E5D5C4" stroke-width="2" transform="rotate(-6 680 496)"/>
+    <line x1="635" y1="478" x2="720" y2="469" stroke="#D5C0AD" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="637" y1="494" x2="722" y2="485" stroke="#D5C0AD" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="639" y1="510" x2="705" y2="503" stroke="#D5C0AD" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Pen -->
+    <line x1="600" y1="538" x2="718" y2="518" stroke="#9B7053" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Warm Coffee Mug (Front Left) -->
+  <g filter="url(#softShadow)">
+    <path d="M120 468 L178 468 L174 526 C173 534 166 540 149 540 C132 540 125 534 124 526 Z" fill="#FFFBF6" stroke="#E4D2C1" stroke-width="2"/>
+    <path d="M177 480 C196 480 196 516 175 516" fill="none" stroke="#E4D2C1" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="149" cy="468" rx="29" ry="7" fill="#C79F7D"/>
+  </g>
+</svg>

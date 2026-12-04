@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Serene golden hour exploration scenery with hills, sun, and compass">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EDE4"/>
+      <stop offset="48%" stop-color="#F5DFD1"/>
+      <stop offset="100%" stop-color="#EAD8CC"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4DED3"/>
+      <stop offset="100%" stop-color="#BCCBBF"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D5BCA6"/>
+      <stop offset="100%" stop-color="#B99679"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A88063"/>
+      <stop offset="100%" stop-color="#845D43"/>
+    </linearGradient>
+    <filter id="exploreShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#785239" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Golden Hour Pastel Sky -->
+  <rect width="800" height="600" fill="url(#skyGrad)"/>
+
+  <!-- Warm Sun & Halo -->
+  <circle cx="535" cy="185" r="105" fill="#FFF9F0" opacity="0.35"/>
+  <circle cx="535" cy="185" r="64" fill="#FFF5E6" opacity="0.88"/>
+
+  <!-- Soft Clouds -->
+  <g fill="#FFFFFF" opacity="0.65">
+    <rect x="110" y="128" width="160" height="28" rx="14"/>
+    <rect x="148" y="114" width="90" height="24" rx="12"/>
+    <rect x="560" y="102" width="135" height="24" rx="12"/>
+  </g>
+
+  <!-- Distant Sage Mountains -->
+  <path d="M0 355 Q165 235 335 315 T660 285 L800 320 L800 600 L0 600 Z" fill="url(#hillFar)"/>
+
+  <!-- Mid Warm Caramel Hills -->
+  <path d="M0 412 Q210 318 420 385 T800 362 L800 600 L0 600 Z" fill="url(#hillMid)"/>
+
+  <!-- Foreground Rolling Hill & Winding Path -->
+  <path d="M0 468 Q250 402 490 468 T800 448 L800 600 L0 600 Z" fill="url(#hillNear)"/>
+  <path d="M355 600 C375 535 450 515 478 466 C495 438 470 422 440 408" fill="none" stroke="#F4E7DA" stroke-width="18" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Floating Glass Vintage Camera Card (Bottom Left) -->
+  <g filter="url(#exploreShadow)" transform="translate(86, 378)">
+    <rect width="192" height="148" rx="24" fill="#FFFDF9" opacity="0.82" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Minimalist Camera -->
+    <rect x="38" y="42" width="116" height="74" rx="14" fill="#E8D7C6" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="64" y="30" width="40" height="14" rx="6" fill="#C9A88E"/>
+    <circle cx="96" cy="79" r="24" fill="#FFFBF6" stroke="#9B7053" stroke-width="4"/>
+    <circle cx="96" cy="79" r="12" fill="#9B7053" opacity="0.75"/>
+    <circle cx="136" cy="56" r="5" fill="#9B7053"/>
+  </g>
+
+  <!-- Floating Glass Compass Badge (Top Left) -->
+  <g filter="url(#exploreShadow)" transform="translate(96, 198)">
+    <rect width="180" height="58" rx="29" fill="#FFFDF9" opacity="0.78" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="32" cy="29" r="16" fill="#D5E2D7"/>
+    <polygon points="32,17 37,29 32,41 27,29" fill="#785239"/>
+    <rect x="60" y="21" width="84" height="7" rx="3.5" fill="#9B7053" opacity="0.7"/>
+    <rect x="60" y="34" width="60" height="6" rx="3" fill="#B69F8D" opacity="0.65"/>
+  </g>
+</svg>

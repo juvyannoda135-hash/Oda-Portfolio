@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Aesthetic minimalist headphones and warm music atmosphere">
+  <defs>
+    <linearGradient id="musicBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF5EE"/>
+      <stop offset="50%" stop-color="#F2E2D4"/>
+      <stop offset="100%" stop-color="#E9D6CE"/>
+    </linearGradient>
+    <linearGradient id="bandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#DFCBB9"/>
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7D4C2"/>
+      <stop offset="100%" stop-color="#B99173"/>
+    </linearGradient>
+    <filter id="musicShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#785239" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#musicBg)"/>
+
+  <!-- Ambient Soft Circles & Sound Waves -->
+  <circle cx="400" cy="305" r="220" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="400" cy="305" r="165" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.65" stroke-dasharray="8 10"/>
+  <circle cx="620" cy="130" r="130" fill="#F4D3BE" opacity="0.5"/>
+  <circle cx="170" cy="480" r="145" fill="#E2DAEC" opacity="0.45"/>
+
+  <!-- Frosted Glass Disc behind Headphones -->
+  <circle cx="400" cy="305" r="140" fill="#FFFDF9" opacity="0.58" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Minimalist Cream Over-Ear Headphones -->
+  <g filter="url(#musicShadow)">
+    <!-- Headband -->
+    <path d="M250 320 C250 185 550 185 550 320" fill="none" stroke="url(#bandGrad)" stroke-width="32" stroke-linecap="round"/>
+    <path d="M250 320 C250 185 550 185 550 320" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <!-- Left Ear Cup -->
+    <rect x="218" y="295" width="58" height="122" rx="29" fill="url(#cupGrad)" stroke="#FFFBF6" stroke-width="3"/>
+    <rect x="260" y="308" width="26" height="96" rx="13" fill="#FFF9F2" stroke="#E4D3C3" stroke-width="2"/>
+    <!-- Right Ear Cup -->
+    <rect x="524" y="295" width="58" height="122" rx="29" fill="url(#cupGrad)" stroke="#FFFBF6" stroke-width="3"/>
+    <rect x="514" y="308" width="26" height="96" rx="13" fill="#FFF9F2" stroke="#E4D3C3" stroke-width="2"/>
+  </g>
+
+  <!-- Floating Glass Soundwave Pill -->
+  <g transform="translate(278, 456)">
+    <rect width="244" height="58" rx="29" fill="#FFFDF9" opacity="0.78" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="34" cy="29" r="16" fill="#9B7053"/>
+    <polygon points="30,22 43,29 30,36" fill="#FFFDF9"/>
+    <!-- Equalizer Bars -->
+    <rect x="70" y="22" width="6" height="14" rx="3" fill="#B99173"/>
+    <rect x="84" y="14" width="6" height="30" rx="3" fill="#9B7053"/>
+    <rect x="98" y="19" width="6" height="20" rx="3" fill="#C9A88E"/>
+    <rect x="112" y="12" width="6" height="34" rx="3" fill="#9B7053"/>
+    <rect x="126" y="20" width="6" height="18" rx="3" fill="#B99173"/>
+    <rect x="140" y="15" width="6" height="28" rx="3" fill="#9B7053"/>
+    <rect x="154" y="22" width="6" height="14" rx="3" fill="#C9A88E"/>
+    <rect x="168" y="17" width="6" height="24" rx="3" fill="#B99173"/>
+    <rect x="182" y="23" width="6" height="12" rx="3" fill="#C9A88E"/>
+    <rect x="196" y="19" width="6" height="20" rx="3" fill="#9B7053"/>
+    <rect x="210" y="24" width="6" height="10" rx="3" fill="#C9A88E"/>
+  </g>
+
+  <!-- Subtle Floating Musical Notes -->
+  <g fill="#9B7053" opacity="0.55">
+    <circle cx="152" cy="188" r="10"/>
+    <rect x="159" y="138" width="4.5" height="50" rx="2"/>
+    <path d="M159 138 L195 128 L195 138 L159 148 Z"/>
+    <circle cx="188" cy="178" r="10"/>
+    <rect x="195" y="128" width="4.5" height="50" rx="2"/>
+
+    <circle cx="648" cy="240" r="8"/>
+    <rect x="654" y="200" width="4" height="40" rx="2"/>
+    <path d="M654 200 C668 196 676 206 672 216" fill="none" stroke="#9B7053" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

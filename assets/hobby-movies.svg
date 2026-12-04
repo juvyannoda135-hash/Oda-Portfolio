@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cozy aesthetic movie night illustration with cinema screen and warm glow">
+  <defs>
+    <linearGradient id="movieBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8EFE7"/>
+      <stop offset="55%" stop-color="#EEDFD3"/>
+      <stop offset="100%" stop-color="#E3D4DF"/>
+    </linearGradient>
+    <linearGradient id="cinemaScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F7E8DB"/>
+      <stop offset="100%" stop-color="#EBD5D2"/>
+    </linearGradient>
+    <linearGradient id="sunsetHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C99F81"/>
+      <stop offset="100%" stop-color="#9B7053"/>
+    </linearGradient>
+    <filter id="movieShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#785239" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#movieBg)"/>
+
+  <!-- Warm Fairy Light Bokeh -->
+  <circle cx="130" cy="110" r="24" fill="#FFF7E8" opacity="0.7"/>
+  <circle cx="210" cy="84" r="14" fill="#F4D3BE" opacity="0.75"/>
+  <circle cx="660" cy="105" r="28" fill="#FFF7E8" opacity="0.65"/>
+  <circle cx="710" cy="175" r="16" fill="#EED0CC" opacity="0.7"/>
+  <circle cx="115" cy="470" r="120" fill="#F4D3BE" opacity="0.4"/>
+  <circle cx="685" cy="480" r="130" fill="#E2DAEC" opacity="0.45"/>
+
+  <!-- Frosted Glass Cinema Frame -->
+  <g filter="url(#movieShadow)">
+    <rect x="135" y="110" width="530" height="320" rx="28" fill="#FFFDF9" opacity="0.75" stroke="#FFFFFF" stroke-width="2.5"/>
+    <rect x="158" y="133" width="484" height="274" rx="18" fill="url(#cinemaScreen)"/>
+
+    <!-- Dreamy Film Scene inside Screen -->
+    <circle cx="515" cy="212" r="42" fill="#F4CFB3" opacity="0.85"/>
+    <path d="M158 340 Q285 268 415 322 T642 308 L642 407 L158 407 Z" fill="#D9B9A0" opacity="0.75"/>
+    <path d="M158 368 Q320 306 475 352 T642 346 L642 407 L158 407 Z" fill="url(#sunsetHill)" opacity="0.82"/>
+
+    <!-- Play Button Overlay -->
+    <circle cx="400" cy="270" r="40" fill="#FFFDF9" opacity="0.82" stroke="#FFFFFF" stroke-width="2"/>
+    <polygon points="390,252 420,270 390,288" fill="#9B7053"/>
+
+    <!-- Progress Bar -->
+    <rect x="194" y="378" width="412" height="6" rx="3" fill="#FFFDF9" opacity="0.6"/>
+    <rect x="194" y="378" width="175" height="6" rx="3" fill="#FFFDF9"/>
+  </g>
+
+  <!-- Cozy Clapperboard / Popcorn Bowl Accent at Bottom -->
+  <g filter="url(#movieShadow)">
+    <!-- Popcorn Bowl -->
+    <circle cx="246" cy="462" r="16" fill="#FFF8EC"/>
+    <circle cx="268" cy="454" r="18" fill="#FBEBD2"/>
+    <circle cx="292" cy="460" r="16" fill="#FFF8EC"/>
+    <circle cx="256" cy="472" r="14" fill="#F8E2C2"/>
+    <circle cx="280" cy="472" r="15" fill="#FFF8EC"/>
+    <path d="M228 474 L310 474 L298 538 C297 545 290 550 282 550 L256 550 C248 550 241 545 240 538 Z" fill="#FFFDF9" stroke="#E4D2C1" stroke-width="2"/>
+    <line x1="252" y1="476" x2="257" y2="548" stroke="#EED0CC" stroke-width="8"/>
+    <line x1="286" y1="476" x2="281" y2="548" stroke="#EED0CC" stroke-width="8"/>
+
+    <!-- Minimalist Film Ticket Glass Card -->
+    <g transform="translate(362, 466)">
+      <rect width="235" height="76" rx="18" fill="#FFFDF9" opacity="0.82" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="42" cy="38" r="18" fill="#EED0CC"/>
+      <rect x="74" y="24" width="110" height="10" rx="5" fill="#9B7053" opacity="0.65"/>
+      <rect x="74" y="44" width="132" height="8" rx="4" fill="#C4B09F" opacity="0.6"/>
+    </g>
+  </g>
+</svg>
